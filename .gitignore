@@ -1,0 +1,22 @@
+# Dữ liệu - không đưa lên GitHub (dung lượng lớn / riêng tư)
+videos/*
+dataset/images/*
+dataset/rejected/*
+logs/*
+!videos/.gitkeep
+!dataset/images/.gitkeep
+!dataset/rejected/.gitkeep
+!logs/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Hệ điều hành / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
